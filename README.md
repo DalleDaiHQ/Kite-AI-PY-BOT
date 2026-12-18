@@ -2,7 +2,7 @@
 
 A fully automated Python bot for interacting with the Kite AI Ozone testnet. Designed to streamline onboarding, staking, and daily tasks across multiple wallets with proxy support and 2Captcha integration.
 
-> **Made by Cryptodai3 | Powered by YetiDAO**
+> **Made by DalleDai | Powered by YetiDAO**
 
 ---
 
@@ -69,7 +69,7 @@ To use it, simply add your API key to 2captcha_key.txt.
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/DalleDai/Kite-AI-PY-BOT.git
+git clone https://github.com/DalleDaiHQ/Kite-AI-PY-BOT.git
 cd Kite-AI-PY-BOT
 ```
 
@@ -179,7 +179,7 @@ pip install package_name==version
 
 ## 🌐 Community
 
-📢 Telegram Channel: [CryptoDai3](https://t.me/cryptodai3)  
+📢 Telegram Channel: [DalleDai](https://t.me/dalle_dai)  
 🌍 By: [YetiDAO](https://t.me/yetidao)
 
 ---
