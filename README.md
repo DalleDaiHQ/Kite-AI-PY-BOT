@@ -179,7 +179,7 @@ pip install package_name==version
 
 ## 🌐 Community
 
-📢 Telegram Channel: [DalleDai](https://t.me/dalle_dai)  
+📢 Telegram Channel: [DalleDai](https://t.me/DalleDai)  
 🌍 By: [YetiDAO](https://t.me/yetidao)
 
 ---
@@ -193,4 +193,3 @@ This project is licensed under the MIT License.
 > ⭐️ If this helped you, drop a star and share the repo! Let’s grow together.
 
 ---
-
